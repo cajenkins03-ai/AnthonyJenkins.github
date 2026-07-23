@@ -1,0 +1,73 @@
+<!--
+Author: Anthony Jenkins
+Date: 07-19-2026
+File Name: about.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | About</title>
+    
+    <!-- External Stylesheet (Adjust path if styles.css is in a css/ folder) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- GLOBAL HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Portfolio</a>
+
+            <!-- Mobile Dropdown Toggle Button -->
+            <button id="menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation">
+                ☰ Menu
+            </button>
+
+            <!-- Navigation Links -->
+            <ul id="nav-menu" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- Theme Toggle Button -->
+                <li>
+                    <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle dark and light mode">
+                        <span id="theme-icon">🌙</span>
+                        <span id="theme-text">Dark Mode</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE-SPECIFIC CONTENT -->
+    <main>
+        <h1>About Me & My Goals</h1>
+        <p>Hello, My name is Anthony Jenkins. My path to tech started on the field and in the woods. Sports taught me real-time strategy, tactical defense, and how to execute under pressure, while time in nature wired my mind for pattern recognition and systems thinking. Now as a full-stack developer and cybersecurity specialist, I combine those worlds: designing resilient, user-focused web applications from the ground up and securing them with the same defensive foresight I relied on in competitive sports.</p>
+        <p>Here is a list of my top 5 goals for learning web development this semester:</p>
+
+        <!-- Ordered List (5 items) -->
+        <ol>
+            <li>Master semantic HTML5 structure.</li>
+            <li>Learn how to style layouts with CSS Grid and Flexbox.</li>
+            <li>Build responsive websites that look great on mobile devices.</li>
+            <li>Understand basic JavaScript DOM manipulation.</li>
+            <li>Publish a live project using GitHub Pages.</li>
+        </ol>
+
+        <!-- External Hyperlink -->
+        <p>Check out the <a href="https://developer.mozilla.org" target="_blank" rel="noopener">MDN Web Docs</a> for great coding tutorials.</p>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer>
+        <p>&copy; 2026 Anthony Jenkins. All rights reserved.</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="scripts/script.js"></script>
+</body>
+</html>

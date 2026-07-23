@@ -1,0 +1,109 @@
+<!--
+Author: Anthony Jenkins
+Date: 07-19-2026
+File Name: projects.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Projects</title>
+    
+    <!-- External Stylesheet (Adjust path if styles.css is in a css/ folder) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- GLOBAL HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Portfolio</a>
+
+            <!-- Mobile Dropdown Toggle Button -->
+            <button id="menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation">
+                ☰ Menu
+            </button>
+
+            <!-- Navigation Links -->
+            <ul id="nav-menu" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- Theme Toggle Button -->
+                <li>
+                    <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle dark and light mode">
+                        <span id="theme-icon">🌙</span>
+                        <span id="theme-text">Dark Mode</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE-SPECIFIC CONTENT -->
+    <main>
+        <h1>Coursework & Projects</h1>
+        <p>Below is a summary of the assignments completed during this course.</p>
+
+        <!-- Table Requirement (Table Header + 5 rows) -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Week</th>
+                    <th>Assignment Name</th>
+                    <th>Technologies Used</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Week 1</td>
+                    <td>HTML Basics Lab</td>
+                    <td>HTML5</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>Week 3</td>
+                    <td>CSS Styling & Colors</td>
+                    <td>CSS3</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>Week 6</td>
+                    <td>Responsive Layouts</td>
+                    <td>Flexbox & Media Queries</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>Week 10</td>
+                    <td>Form Creation</td>
+                    <td>HTML Forms</td>
+                    <td>Completed</td>
+                </tr>
+                <tr>
+                    <td>Week 14</td>
+                    <td>Advanced CSS & JS</td>
+                    <td>CSS Animations / JS</td>
+                    <td>Completed</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Responsive Image -->
+        <div style="margin-top: 2rem;">
+            <img src="resources/html-code-writtining-video.jpg" alt="Placeholder image of code projects" class="responsive-img">
+        </div>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer>
+        <p>&copy; 2026 Anthony Jenkins. All rights reserved.</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="scripts/script.js"></script>
+</body>
+</html>

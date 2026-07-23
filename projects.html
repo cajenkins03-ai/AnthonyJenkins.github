@@ -1,0 +1,76 @@
+<!-- 
+Author: Anthony Jenkins
+Date: 07-19-2026
+File Name: Home.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Home</title>
+    
+    <!-- External Stylesheet (Adjust path if styles.css is in a css/ folder) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- GLOBAL HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Portfolio</a>
+
+            <!-- Mobile Dropdown Toggle Button -->
+            <button id="menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation">
+                ☰ Menu
+            </button>
+
+            <!-- Navigation Links -->
+            <ul id="nav-menu" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- Theme Toggle Button -->
+                <li>
+                    <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle dark and light mode">
+                        <span id="theme-icon">🌙</span>
+                        <span id="theme-text">Dark Mode</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE-SPECIFIC CONTENT -->
+    <main>
+        <h1>Welcome to My Final Project</h1>
+        <h2>Student Portfolio & Showcase</h2>
+
+        <p>This website was created for my web development final project. It demonstrates standard HTML5 structure, CSS styling, media embedding, and simple JavaScript interactivity.</p>
+        
+        <p>Feel free to navigate through the pages using the menu above to check out my projects, media samples, and contact form.</p>
+        
+        <!-- Interactive Button Section -->
+        <div class="interactive-widget">
+            <p>Enjoying my portfolio? Leave a quick like!</p>
+            <button id="like-btn" class="btn-primary">👍 Like (<span id="like-count">0</span>)</button>
+        </div>
+
+        <!-- Banner Image -->
+        <img src="resources/IMG_20260614_091444.jpg" alt="Me in oregon " class="responsive-img">
+
+        <!-- External Hyperlink -->
+        <p style="margin-top: 1.5rem;">Learn more about web standards at the <a href="https://www.w3schools.com" target="_blank" rel="noopener">W3Schools Documentation</a>.</p>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer>
+        <p>&copy; 2026 Anthony Jenkins. All rights reserved.</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="scripts/script.js"></script>
+</body>
+</html>

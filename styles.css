@@ -1,0 +1,98 @@
+<!--
+Author: Anthony Jenkins
+Date: 07-19-2026
+File Name: contact.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Contact</title>
+    
+    <!-- External Stylesheet (Adjust path if styles.css is in a css/ folder) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- GLOBAL HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Portfolio</a>
+
+            <!-- Mobile Dropdown Toggle Button -->
+            <button id="menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation">
+                ☰ Menu
+            </button>
+
+            <!-- Navigation Links -->
+            <ul id="nav-menu" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- Theme Toggle Button -->
+                <li>
+                    <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle dark and light mode">
+                        <span id="theme-icon">🌙</span>
+                        <span id="theme-text">Dark Mode</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE-SPECIFIC CONTENT -->
+    <main>
+        <h1>Contact Me</h1>
+        
+        <!-- Email Link -->
+        <p>Have questions? Email me directly at: <a href="mailto:cajenkins03@gmail.com">cajenkins03@gmail.com</a></p>
+
+        <!-- Contact Form Requirement -->
+        <form action="#" method="POST" class="contact-form">
+            
+            <!-- 1. Text Box -->
+            <div class="form-group">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <!-- 2. Dropdown Box -->
+            <div class="form-group">
+                <label for="subject">Reason for Contact:</label>
+                <select id="subject" name="subject">
+                    <option value="general">General Inquiry</option>
+                    <option value="feedback">Project Feedback</option>
+                    <option value="networking">Networking</option>
+                </select>
+            </div>
+
+            <!-- 3. Radio Buttons -->
+            <div class="form-group">
+                <p>Are you a student or instructor?</p>
+                <label><input type="radio" name="role" value="student"> Student</label>
+                <label><input type="radio" name="role" value="instructor"> Instructor</label>
+            </div>
+
+            <!-- 4. Checkboxes -->
+            <div class="form-group">
+                <p>What topics are you interested in?</p>
+                <label><input type="checkbox" name="interest" value="html"> HTML & CSS</label>
+                <label><input type="checkbox" name="interest" value="js"> JavaScript</label>
+            </div>
+
+            <button type="submit" class="btn-primary">Submit</button>
+        </form>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer>
+        <p>&copy; 2026 Anthony Jenkins. All rights reserved.</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="scripts/"></script>
+</body>
+</html>

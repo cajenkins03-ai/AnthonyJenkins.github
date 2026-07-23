@@ -1,0 +1,66 @@
+<!--
+Author: Anthony Jenkins
+Date: 07-19-2026
+File Name: media.html
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Media</title>
+    
+    <!-- External Stylesheet (Adjust path if styles.css is in a css/ folder) -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- GLOBAL HEADER & NAVIGATION -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Portfolio</a>
+
+            <!-- Mobile Dropdown Toggle Button -->
+            <button id="menu-toggle" class="mobile-toggle" aria-label="Toggle Navigation">
+                ☰ Menu
+            </button>
+
+            <!-- Navigation Links -->
+            <ul id="nav-menu" class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <!-- Theme Toggle Button -->
+                <li>
+                    <button id="theme-toggle" class="btn-theme-toggle" aria-label="Toggle dark and light mode">
+                        <span id="theme-icon">🌙</span>
+                        <span id="theme-text">Dark Mode</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- PAGE-SPECIFIC CONTENT -->
+    <main>
+        <h1>Media Showcase</h1>
+
+        <h2>Embedded Audio</h2>
+        <!-- Embedded Audio Player -->
+        <audio controls>
+            <source src="sample-audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer>
+        <p>&copy; 2026 Anthony Jenkins. All rights reserved.</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="scripts/script.js"></script>
+</body>
+</html>
